@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  transition: background 1.5s, color 1.5s;
+}
+
+h1 {
+  font-size: 3rem;
+  transition: color 1.5s;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 1.5s, transform 0.3s;
+  margin-top: 20px;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
